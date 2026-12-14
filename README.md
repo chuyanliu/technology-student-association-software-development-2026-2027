@@ -6,7 +6,7 @@
     <img src="./github/logo_github_dark.png" width="300">
 </picture>
 
-Hello, this is our submission for the Washington TSA Software Development High School challenge. We made Curio App, an interactive learning site where students experience both learning and teaching. Users may interact with lessons created by others or create their own lessons to share.
+Hello, this is our submission for the TSA Software Development High School challenge. We made Curio App, an interactive learning site where students experience both learning and teaching. Users may interact with lessons created by others or create their own lessons to share.
 
 Through the interactive lesson editor, students learn concepts like rich text editing and gain quiz-making skills as well as course design. Our course editor features a preview button for rapid testing and iteration. Once saved, the lesson can be accessed at any time or exported as a file to your device for long-term safekeeping.
 
